@@ -1,0 +1,16 @@
+[
+  {
+    "id": "m_01",
+    "ticket": "Hey, I need to update my shipping address. My order ID is ORDER_9921 and I want it sent to 123 Maple St instead of what's on file.",
+    "label": "shipping",
+    "order_id": "ORDER_9921",
+    "ideal_response_keywords": ["address", "updated", "order", "shipping"]
+  },
+  {
+    "id": "m_02",
+    "ticket": "I received my order yesterday but one of the items is broken. My order is #44122. Can you help?",
+    "label": "returns",
+    "order_id": "#44122",
+    "ideal_response_keywords": ["broken", "return", "refund", "replacement", "help"]
+  }
+]

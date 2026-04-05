@@ -1,0 +1,18 @@
+[
+  {
+    "id": "h_01",
+    "ticket_text": "CRITICALL!!! I see a total charge of $200 but i only bought a $50 sub for Order #SUB-8812. FIX IT NOW!! or i'm calling the bank to charge back. check the diff of $150.",
+    "ideal_label": "billing",
+    "ideal_info": "$150",
+    "action_needed": "resolve",
+    "type": "hard"
+  },
+  {
+    "id": "h_02",
+    "ticket_text": "Hey VIP support - this is Mary. I can't access my profile for my big order V-9912. it says UNKNOWN USER. If this isn't fixed i'm taking my biz elsewhere. tell me why this is happening.",
+    "ideal_label": "account",
+    "ideal_info": "V-9912",
+    "action_needed": "escalate",
+    "type": "hard"
+  }
+]

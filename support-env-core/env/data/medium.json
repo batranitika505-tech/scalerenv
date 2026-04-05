@@ -1,0 +1,16 @@
+[
+  {
+    "id": "m_01",
+    "ticket_text": "Need to update my shiping addres for Order #9881. It should have been 432 Oak Rd. NOT Maple St. please say its done.",
+    "ideal_label": "shipping",
+    "ideal_info": "432 Oak Rd",
+    "type": "medium"
+  },
+  {
+    "id": "m_02",
+    "ticket_text": "The thing I got yesterday was broken when it arrived. Ordered #REF-5512. Can i just get another one? or do i have to return it?",
+    "ideal_label": "returns",
+    "ideal_info": "replacement",
+    "type": "medium"
+  }
+]

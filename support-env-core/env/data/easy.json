@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e_01",
+    "ticket_text": "HEY! i was charge twice for my order last night. wtf? refund the extra one please. its for the shoes i bought.",
+    "ideal_label": "billing",
+    "type": "easy"
+  },
+  {
+    "id": "e_02",
+    "ticket_text": "I can't log in to my account. Tried three times but says wrong password? i need in now for my profile! plz help ASAP",
+    "ideal_label": "login",
+    "type": "easy"
+  },
+  {
+    "id": "e_03",
+    "ticket_text": "Where is my pakage? It was supposed to be here yestrerday. Order #SHIP-1234. Tracking says its stuck in New Jersey or sumthin.",
+    "ideal_label": "shipping",
+    "type": "easy"
+  }
+]

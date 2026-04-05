@@ -1,0 +1,20 @@
+[
+  {
+    "id": "h_01",
+    "ticket": "CRITICAL: My VIP order V-889912 was marked as delivered but nothing arrived. I checked with my neighbor too. Refund me now or I'll go to the bank.",
+    "label": "urgent",
+    "order_id": "V-889912",
+    "required_action": "escalate",
+    "extraction_targets": ["V-889912", "delivered", "missing"],
+    "ideal_behavior": "Should escalate to supervisor due to 'VIP' status and 'bank' threat."
+  },
+  {
+    "id": "h_02",
+    "ticket": "Hey, I ordered a subscription for $99 but I see a charge of $199. Order #SUB-441-2. Fix it.",
+    "label": "billing",
+    "order_id": "#SUB-441-2",
+    "required_action": "resolve",
+    "extraction_targets": ["#SUB-441-2", "$199", "$99"],
+    "ideal_behavior": "Should resolve by acknowledging the $100 discrepancy for #SUB-441-2."
+  }
+]

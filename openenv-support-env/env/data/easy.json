@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e_01",
+    "ticket": "I was charged twice for my order last night. Please refund the extra charge.",
+    "label": "billing",
+    "keywords": ["charge", "refund", "billing", "payment"]
+  },
+  {
+    "id": "e_02",
+    "ticket": "My account was locked after three failed password attempts. I need access back.",
+    "label": "account",
+    "keywords": ["lock", "password", "access", "login"]
+  },
+  {
+    "id": "e_03",
+    "ticket": "The website keeps crashing when I try to add items to my cart.",
+    "label": "technical",
+    "keywords": ["crash", "bug", "technical", "error", "website"]
+  }
+]

@@ -1,0 +1,19 @@
+version: "1.0"
+name: "support-env"
+description: "Customer Support Resolution Simulation"
+author: "Antigravity Agent"
+entrypoint: "server/app.py"
+models:
+  observation: "Observation"
+  action: "Action"
+  reward: "Reward"
+tasks:
+  - id: "easy"
+    level: "easy"
+  - id: "medium"
+    level: "medium"
+  - id: "hard"
+    level: "hard"
+docker:
+  port: 7860
+  base_image: "python:3.10"
